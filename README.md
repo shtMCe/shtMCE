@@ -2,7 +2,7 @@
 
 # Olá! Eu sou a Maria Cecília 👋
 
-### Estudante de Sistemas de Informação • UFV - CRP | 2º período
+### Estudante de Sistemas de Informação • UFV - CRP | 3º período
 
 </div>
 
@@ -26,7 +26,7 @@ Enquanto muita gente corre para aprender dezenas de frameworks, eu decidi seguir
 
 Quero construir uma base sólida primeiro.
 
-Atualmente estudo **Sistemas de Informação** na **Universidade Federal de Viçosa (UFV)** e concentro meus estudos em lógica de programação, algoritmos, estruturas de dados e linguagem C.
+Atualmente estudo **Sistemas de Informação** na **Universidade Federal de Viçosa (UFV)** e concentro meus estudos em lógica de programação, algoritmos, estruturas de dados, linguagem C e C++ (utilizado principalmente nas maratonas de programação).
 
 Acredito que dominar os fundamentos é o que permite aprender qualquer tecnologia com mais facilidade no futuro.
 
@@ -37,9 +37,8 @@ Meu objetivo é evoluir constantemente e conquistar minha primeira oportunidade 
 # 🚀 Atualmente
 
 - 🧠 Resolvendo exercícios no Beecrowd
-- 🏆 Participando de maratonas de programação
-- 💻 Desenvolvendo projetos em Linguagem C
-- 🌱 Estudando Estruturas de Dados
+- 🏆 Participando das aulas da maratonas de programação
+- 🌱 Estudando Estruturas de Dados e Programação Orientada a Objetos
 
 ---
 
@@ -73,7 +72,7 @@ Durante esse projeto pratiquei:
 - Funções de Combate
 - Organização de Código
 
-Esse projeto representa minha evolução na linguagem C e na construção de software.
+Esse projeto representa minha evolução na linguagem C e na construção de software já no meu primeiro período.
 
 ---
 
@@ -83,7 +82,7 @@ Esse projeto representa minha evolução na linguagem C e na construção de sof
 Lógica de Programação
         │
         ▼
-Linguagem C
+Linguagem C e C++
         │
         ▼
 Beecrowd
@@ -101,9 +100,6 @@ Estruturas de Dados
 SQL
         │
         ▼
-Java
-        │
-        ▼
 🚀 Primeira oportunidade como Desenvolvedora
 ```
 
@@ -114,25 +110,12 @@ Java
 | Conhecimento | Status |
 |---------------|:----:|
 | Lógica de Programação | 🟣🟣🟣🟣🟣 |
-| Linguagem C | 🟣🟣🟣🟣⚪ |
+| Linguagem C | 🟣🟣🟣🟣🟣 |
 | Git & GitHub | 🟣🟣🟣🟣⚪ |
-| HTML | 🟣🟣🟣⚪⚪ |
-| SQL | 🟣🟣⚪⚪⚪ |
-| Estruturas de Dados | 🟣🟣⚪⚪⚪ |
+| Linguagem C++ | 🟣🟣🟣⚪⚪ |
+| Estruturas de Dados | 🟣🟣🟣⚪⚪ |
+| SQL | 🟣⚪⚪⚪⚪ |
 
----
-
-# 🧠 Minha filosofia
-
-> Não quero aprender dezenas de tecnologias superficialmente.
->
-> Quero entender profundamente uma.
->
-> Quero escrever código limpo.
->
-> Quero resolver problemas antes de pensar em frameworks.
->
-> Acredito que uma boa base nunca fica obsoleta.
 
 ---
 
@@ -157,7 +140,7 @@ Java
 - 🎯 Conseguir minha primeira oportunidade como Desenvolvedora
 - 📚 Dominar Estruturas de Dados
 - 🧩 Evoluir cada vez mais em Algoritmos
-- 🚀 Construir projetos maiores
+- 🚀 Batalhar na Maratona de Programação da SBC
 
 ---
 
